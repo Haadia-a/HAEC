@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: haecxai
+Version: 0.1.0
+Summary: Concept-based XAI evaluation library
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: torch
+Requires-Dist: torchvision
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: matplotlib
+Requires-Dist: scikit-learn
+Requires-Dist: scikit-image
+Requires-Dist: Pillow
+Requires-Dist: tqdm
+Requires-Dist: zennit
+Requires-Dist: seaborn
+Requires-Dist: pandas
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"

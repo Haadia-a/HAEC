@@ -1,0 +1,16 @@
+torch
+torchvision
+numpy
+scipy
+matplotlib
+scikit-learn
+scikit-image
+Pillow
+tqdm
+zennit
+seaborn
+pandas
+
+[dev]
+pytest
+pytest-cov
